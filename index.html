@@ -1,886 +1,1195 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio Final - Semillas de Vida | San Jacinto Bolívar</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#2F855A',
-                        secondary: '#DD6B20',
-                        accent: '#3182CE',
-                        zenu: '#6B46C1',
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    <style>
-        .hero-pattern {
-            background-image: radial-gradient(#2F855A 1px, transparent 1px);
-            background-size: 20px 20px;
-        }
-        .map-container {
-            height: 400px;
-            background-image: url('https://maps.googleapis.com/maps/api/staticmap?center=San+Jacinto,Bolivar&zoom=12&size=800x400&maptype=terrain&key=YOUR_API_KEY');
-            background-size: cover;
-        }
-    </style>
-</head>
-<body class="font-sans bg-gray-50">
-    <!-- Header -->
-    <header class="bg-white shadow-md">
-    <div class="container mx-auto px-4 py-6 flex justify-between items-center">
-        <div>
-            <h1 class="text-2xl font-bold text-primary">Portafolio Final de la Práctica Educativa</h1>
-            <p class="text-gray-600">Eje 4 - Educación Sostenible y Ecosofía</p>
-        </div>
-        <div class="flex items-center space-x-4">
-            <!-- Logo Universidad (enlace directo) -->
-          <img src="https://drive.google.com/thumbnail?id=1jJ1OZ6ZQgsfDrm8RMbxoZV94jSy-tOo8" 
-                 alt="Logo Universidad" 
-                 class="h-12">
-     
-            <!-- Logo Comunidad (enlace directo) -->
-            <img src="https://drive.google.com/thumbnail?id=1t30dkN8nBO42DAEyWtAYq9u7JvVQ-zv9" 
-                 alt="Logo Comunidad" 
-                 class="h-12">
-        </div>
-    </div>
-</header>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semillas de Vida | Portafolio Final — Educación Sostenible y Ecosofía</title>
+  <meta name="description" content="Portafolio final de la práctica educativa Semillas de Vida: aprendizaje y ecosofía para la transformación comunitaria en San Jacinto, Bolívar. Eje 4 - Educación Sostenible y Ecosofía.">
+  <meta name="theme-color" content="#1f4d3a">
+  <meta property="og:title" content="Semillas de Vida | Portafolio Final">
+  <meta property="og:description" content="Aprendizaje y Ecosofía para la transformación comunitaria en San Jacinto Bolívar. Grupo 33-34 · Mayo 2025.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f4d3a'/%3E%3Cpath d='M32 49c-10-3-16-11-16-21 11 0 19 5 22 14 2-12 9-19 19-20 1 13-6 24-25 27Z' fill='%23d7a64a'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #f7f3e8;
+      --surface: #fffdf8;
+      --ink: #1f2a24;
+      --muted: #58645c;
+      --green: #1f4d3a;
+      --green-2: #2f6b52;
+      --green-3: #193d2f;
+      --gold: #d7a64a;
+      --terracotta: #c86945;
+      --teal: #2d6f6a;
+      --plum: #6b4b7a;
+      --line: #e5ddcd;
+      --radius: 22px;
+      --shadow: 0 18px 45px rgba(26, 48, 36, .10);
+      --shadow-sm: 0 8px 22px rgba(26, 48, 36, .07);
+      --max: 1160px;
+      --sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+      --serif: Georgia, "Times New Roman", Times, serif;
+    }
 
-    <!-- Hero Section -->
-    <section class="hero-pattern py-16">
-        <div class="container mx-auto px-4 text-center">
-         <h1 class="text-4xl md:text-5xl font-bold text-green-500 mb-4 drop-shadow-lg">Semillas de Vida</h1>
-            <h2 class="text-2xl md:text-3xl font-semibold text-white mb-8">Aprendizaje y Ecosofía para la transformación comunitaria en San Jacinto Bolívar</h2>
-            
-            <div class="max-w-4xl mx-auto bg-white bg-opacity-90 rounded-lg shadow-xl p-6">
-                <p class="text-lg text-gray-700 mb-4">"Recuperando saberes ancestrales para sembrar futuro"</p>
-                <div class="flex flex-wrap justify-center gap-4 mt-6">
-                    <div class="flex items-center">
-                        <i class="fas fa-users text-secondary mr-2"></i>
-                        <span>Grupo 33-34</span>
-                    </div>
-                    <div class="flex items-center">
-                        <i class="fas fa-calendar-alt text-secondary mr-2"></i>
-                        <span>Mayo 2025</span>
-                    </div>
-                    <div class="flex items-center">
-                        <i class="fas fa-map-marker-alt text-secondary mr-2"></i>
-                        <span>San Jacinto Bolívar</span>
-                    </div>
-                </div>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.68;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 520px at 88% -4%, rgba(215, 166, 74, .17), transparent 60%),
+        radial-gradient(720px 480px at 4% 16%, rgba(47, 107, 82, .10), transparent 60%),
+        var(--bg);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    svg { display: block; }
+    a { color: var(--green); text-underline-offset: 3px; }
+    a:hover { color: var(--terracotta); }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+
+    h1, h2, h3, h4 {
+      font-family: var(--serif);
+      color: var(--green);
+      line-height: 1.12;
+      margin: 0 0 .5em;
+      letter-spacing: -.015em;
+    }
+    h1 { font-size: clamp(2.7rem, 6.2vw, 4.8rem); line-height: 1.02; }
+    h2 { font-size: clamp(1.85rem, 3.5vw, 2.7rem); }
+    h3 { font-size: 1.35rem; }
+    h4 { font-size: 1.08rem; }
+    p { margin: 0 0 1em; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 0; padding-left: 1.15rem; }
+    li + li { margin-top: .35rem; }
+
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    .skip-link {
+      position: fixed; top: -100px; left: 16px; z-index: 200;
+      background: var(--green); color: #fff; padding: 12px 18px; border-radius: 10px;
+      font-weight: 700; text-decoration: none;
+    }
+    .skip-link:focus { top: 12px; color: #fff; }
+
+    .icon { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    .icon.solid { fill: currentColor; stroke: none; }
+
+    /* ---------- Header ---------- */
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(247, 243, 232, .92);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(31, 77, 58, .13);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 22px;
+      padding: 13px 0;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 12px;
+      text-decoration: none; color: var(--green); flex: none;
+    }
+    .brand-mark {
+      width: 42px; height: 42px; border-radius: 13px; background: var(--green);
+      color: var(--gold); display: grid; place-items: center; flex: none;
+      box-shadow: 0 8px 18px rgba(31, 77, 58, .25);
+    }
+    .brand-mark .icon { width: 24px; height: 24px; }
+    .brand-text strong { display: block; font-family: var(--serif); font-size: 1.17rem; line-height: 1.1; letter-spacing: -.01em; }
+    .brand-text span { display: block; font-size: .70rem; color: var(--muted); text-transform: uppercase; letter-spacing: .10em; font-weight: 700; margin-top: 3px; }
+    .nav-links {
+      display: flex; align-items: center; gap: 4px; flex-wrap: wrap; justify-content: flex-end;
+      list-style: none; margin: 0; padding: 0;
+    }
+    .header-inner nav { min-width: 0; }
+    .nav-links li { margin: 0; }
+    .nav-links a {
+      display: inline-block; padding: 8px 11px; border-radius: 999px;
+      color: var(--ink); text-decoration: none; font-size: .88rem; font-weight: 600;
+      white-space: nowrap;
+    }
+    .nav-links a:hover { background: rgba(31, 77, 58, .09); color: var(--green); }
+
+    /* ---------- Hero ---------- */
+    .hero { padding: clamp(44px, 6.5vw, 84px) 0 42px; }
+    .hero-grid {
+      display: grid; grid-template-columns: minmax(0, 1.13fr) minmax(300px, .87fr);
+      gap: clamp(32px, 5vw, 64px); align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: .76rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--green); background: rgba(31, 77, 58, .08);
+      border: 1px solid rgba(31, 77, 58, .16); padding: 7px 13px; border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .eyebrow .icon { width: 14px; height: 14px; }
+    .hero-kicker { font-size: .92rem; font-weight: 700; color: var(--terracotta); margin-bottom: 6px; }
+    .hero h1 { margin-bottom: 14px; }
+    .hero h1 em { font-style: normal; color: var(--terracotta); }
+    .hero-subtitle {
+      font-family: var(--sans); font-size: clamp(1.08rem, 1.8vw, 1.32rem);
+      line-height: 1.45; font-weight: 600; color: var(--green-2); margin: 0 0 18px;
+    }
+    .hero-quote {
+      margin: 0 0 22px; padding: 0 0 0 16px; border-left: 3px solid var(--gold);
+      font-family: var(--serif); font-size: 1.16rem; font-style: italic; color: var(--ink);
+    }
+    .meta-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+    .chip {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 7px 12px; border-radius: 999px; background: rgba(255, 253, 248, .88);
+      border: 1px solid var(--line); font-size: .85rem; color: var(--ink); font-weight: 600;
+    }
+    .chip .icon { width: 15px; height: 15px; color: var(--terracotta); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 12px 19px; border-radius: 999px; font-weight: 700; font-size: .92rem;
+      text-decoration: none; border: 1px solid transparent; transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--green); color: #fff; box-shadow: 0 10px 22px rgba(31, 77, 58, .22); }
+    .btn-primary:hover { background: var(--green-3); color: #fff; }
+    .btn-ghost { background: rgba(255, 253, 248, .8); color: var(--green); border-color: rgba(31, 77, 58, .22); }
+    .btn-ghost:hover { background: #fff; color: var(--green); }
+
+    .hero-art {
+      position: relative; isolation: isolate; overflow: hidden;
+      min-height: 430px; border-radius: 32px;
+      background: linear-gradient(145deg, #1c4a37 0%, #2b6b51 58%, #3b7d60 100%);
+      box-shadow: var(--shadow); padding: 28px;
+      display: grid; place-items: center;
+    }
+    .hero-art::before {
+      content: ""; position: absolute; inset: 0; z-index: -1;
+      background-image: radial-gradient(rgba(255,255,255,.18) 1.3px, transparent 1.3px);
+      background-size: 22px 22px; opacity: .55;
+    }
+    .hero-art::after {
+      content: ""; position: absolute; z-index: -1; width: 360px; height: 360px; border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.17); top: 50%; left: 50%; transform: translate(-50%, -50%);
+      box-shadow: 0 0 0 42px rgba(255,255,255,.045), 0 0 0 84px rgba(255,255,255,.035);
+    }
+    .hero-emblem { width: min(68%, 290px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 8px solid rgba(255,253,248,.92); box-shadow: 0 20px 40px rgba(0,0,0,.25); background: #efe9da; }
+    .hero-emblem img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-badge {
+      position: absolute; display: flex; align-items: center; gap: 10px;
+      background: rgba(255, 253, 248, .95); color: var(--green);
+      border-radius: 15px; padding: 10px 13px; box-shadow: 0 12px 26px rgba(0,0,0,.17);
+      font-size: .78rem; line-height: 1.25; max-width: 230px;
+    }
+    .hero-badge img { width: 38px; height: 38px; border-radius: 9px; object-fit: cover; flex: none; }
+    .hero-badge strong { display: block; font-size: .83rem; }
+    .hero-badge span { color: var(--muted); display: block; font-size: .71rem; }
+    .hero-badge-top { top: 22px; left: 22px; }
+    .hero-badge-bottom { right: 22px; bottom: 22px; }
+    .hero-badge-bottom .icon { color: var(--terracotta); width: 24px; height: 24px; }
+
+    /* ---------- Stats ---------- */
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 38px; }
+    .stat {
+      background: rgba(255, 253, 248, .78); border: 1px solid var(--line);
+      border-radius: 18px; padding: 18px 18px 16px; box-shadow: var(--shadow-sm);
+    }
+    .stat strong { display: block; font-family: var(--serif); color: var(--green); font-size: 1.65rem; line-height: 1; margin-bottom: 5px; }
+    .stat span { font-size: .83rem; color: var(--muted); font-weight: 600; line-height: 1.35; display: block; }
+
+    /* ---------- Sections ---------- */
+    .section { padding: clamp(54px, 7vw, 82px) 0; border-top: 1px solid rgba(31, 77, 58, .12); scroll-margin-top: 88px; }
+    .section-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 17px; align-items: start; margin-bottom: 30px; max-width: 800px; }
+    .section-num {
+      width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center;
+      background: var(--green); color: var(--gold); font-family: var(--serif); font-size: 1.25rem; font-weight: 700;
+      box-shadow: 0 9px 20px rgba(31, 77, 58, .20);
+    }
+    .section-head .eyebrow { margin-bottom: 8px; padding: 5px 10px; font-size: .68rem; }
+    .section-head h2 { margin-bottom: 7px; }
+    .section-head p { color: var(--muted); margin: 0; font-size: .98rem; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .grid-2 > *, .grid-3 > *, .grid-4 > *, .gallery > *, .team-grid > *, .stats > * { min-width: 0; }
+    .stack { display: grid; gap: 22px; }
+    .mt-24 { margin-top: 24px; }
+    .mt-32 { margin-top: 32px; }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: clamp(20px, 3vw, 28px); box-shadow: var(--shadow-sm);
+    }
+    .card h3 { margin-bottom: 10px; }
+    .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+    .card-kicker { font-size: .72rem; text-transform: uppercase; letter-spacing: .11em; font-weight: 800; color: var(--terracotta); margin-bottom: 7px; }
+    .muted { color: var(--muted); }
+    .text-sm { font-size: .89rem; }
+    .highlight {
+      background: linear-gradient(135deg, #eef4ee, #f9f4e8); border: 1px solid #dbe5da;
+      border-left: 4px solid var(--green-2); border-radius: 16px; padding: 18px 20px;
+    }
+    .highlight p { margin: 0; }
+    .quote-line { font-family: var(--serif); font-style: italic; font-size: 1.08rem; color: var(--green-3); }
+    .quote-line cite { display: block; font-family: var(--sans); font-style: normal; font-size: .8rem; color: var(--muted); margin-top: 8px; font-weight: 600; }
+
+    .pillar { border-top: 4px solid var(--green-2); }
+    .pillar.gold { border-top-color: var(--gold); }
+    .pillar.terracotta { border-top-color: var(--terracotta); }
+    .pillar.teal { border-top-color: var(--teal); }
+    .pillar .icon { width: 26px; height: 26px; color: var(--green-2); margin-bottom: 10px; }
+    .pillar.gold .icon { color: #b27b1f; }
+    .pillar.terracotta .icon { color: var(--terracotta); }
+    .pillar.teal .icon { color: var(--teal); }
+
+    .map-card { padding: 0; overflow: hidden; min-height: 300px; display: grid; }
+    .map-card iframe { width: 100%; height: 100%; min-height: 300px; border: 0; }
+    .map-caption { padding: 12px 16px; font-size: .8rem; color: var(--muted); background: var(--surface); border-top: 1px solid var(--line); }
+
+    .objectives { display: grid; gap: 12px; list-style: none; padding: 0; margin: 0; }
+    .objectives li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; margin: 0; }
+    .obj-num { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--green); color: #fff; font-weight: 800; font-size: .9rem; }
+
+    /* Practice */
+    .program-card {
+      display: grid; grid-template-columns: minmax(240px, .82fr) minmax(0, 1.35fr);
+      border-radius: 26px; overflow: hidden; box-shadow: var(--shadow);
+      background: var(--surface); border: 1px solid var(--line);
+    }
+    .program-panel { background: linear-gradient(160deg, var(--green-3), var(--green-2)); color: #f9f5e9; padding: clamp(24px, 3.2vw, 34px); position: relative; overflow: hidden; }
+    .program-panel::after { content: ""; position: absolute; width: 170px; height: 170px; border-radius: 50%; border: 1px solid rgba(255,255,255,.14); right: -60px; bottom: -70px; }
+    .program-panel h3 { color: #fff; font-size: 2rem; margin-bottom: 6px; }
+    .program-panel p { color: rgba(255,255,255,.82); font-size: .93rem; }
+    .program-panel .meta-list { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
+    .program-panel .meta-list li { display: flex; gap: 10px; align-items: flex-start; margin: 0; font-size: .88rem; color: #f9f5e9; }
+    .program-panel .icon { color: var(--gold); margin-top: 3px; }
+    .program-body { padding: clamp(24px, 3.2vw, 34px); }
+    .method-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .method-grid h5 { font-family: var(--serif); font-size: 1.05rem; color: var(--green); margin: 0 0 8px; }
+    .method-grid ul { padding-left: 1.1rem; color: var(--muted); font-size: .92rem; }
+
+    .phase-card { position: relative; padding-top: 24px; }
+    .phase-card .phase-num { font-family: var(--serif); font-size: 2.6rem; line-height: .9; color: rgba(31, 77, 58, .22); display: block; margin-bottom: 7px; }
+    .phase-card h3 { font-size: 1.25rem; }
+    .phase-card p { color: var(--muted); font-size: .92rem; }
+
+    /* Tables */
+    .table-card { padding: 0; overflow: hidden; }
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table.data { width: 100%; min-width: 610px; border-collapse: collapse; font-size: .9rem; }
+    table.data caption { text-align: left; padding: 18px 20px 0; font-family: var(--serif); font-size: 1.15rem; font-weight: 700; color: var(--green); }
+    table.data th, table.data td { padding: 13px 18px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    table.data thead th { background: var(--green); color: #fff; font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; border-bottom: 0; }
+    table.data tbody tr:nth-child(even) { background: rgba(238, 244, 238, .58); }
+    table.data tbody tr:last-child td { border-bottom: 0; }
+    table.data td strong { color: var(--green); }
+    .check { color: var(--green-2); display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: rgba(47, 107, 82, .12); }
+    .check .icon { width: 15px; height: 15px; stroke-width: 2.5; }
+    .table-note { padding: 11px 18px 16px; font-size: .8rem; color: var(--muted); margin: 0; }
+
+    /* Evidence */
+    .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .gallery-card { overflow: hidden; padding: 0; display: flex; flex-direction: column; }
+    .media-frame { position: relative; overflow: hidden; background: #e8e1d2; aspect-ratio: 16 / 10; }
+    .media-frame.tall img { object-position: center 30%; }
+    .media-frame img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .gallery-card:hover .media-frame img { transform: scale(1.035); }
+    .media-frame.portrait { aspect-ratio: 4 / 3; }
+    .media-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .gallery-copy { padding: 18px 20px 20px; flex: 1; }
+    .gallery-copy h3 { font-size: 1.15rem; margin-bottom: 7px; }
+    .gallery-copy p { color: var(--muted); font-size: .88rem; margin: 0; }
+    .podcast-art {
+      height: 100%; min-height: 210px; display: grid; place-items: center; gap: 14px;
+      background: radial-gradient(circle at 50% 35%, #fff8e7, #eadfc5); padding: 24px; text-align: center;
+    }
+    .podcast-mic { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--green); color: var(--gold); box-shadow: 0 8px 18px rgba(31,77,58,.2); }
+    .wave { display: flex; align-items: center; justify-content: center; gap: 4px; height: 34px; }
+    .wave span { width: 4px; border-radius: 99px; background: var(--terracotta); opacity: .7; height: 30%; }
+    .wave span:nth-child(2), .wave span:nth-child(6) { height: 70%; }
+    .wave span:nth-child(3), .wave span:nth-child(7) { height: 100%; }
+    .wave span:nth-child(4) { height: 52%; }
+    .wave span:nth-child(5) { height: 82%; }
+    .tag {
+      display: inline-flex; align-items: center; gap: 5px; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em;
+      color: #8b5e18; background: #fbefd5; border-radius: 999px; padding: 5px 9px; white-space: normal;
+    }
+    .tag.green { color: var(--green); background: rgba(47,107,82,.10); }
+    .tag.terracotta { color: #964927; background: rgba(200,105,69,.13); }
+
+    .testimonial { position: relative; padding-top: 42px; }
+    .testimonial::before { content: "“"; position: absolute; top: 8px; left: 22px; font-family: Georgia, serif; font-size: 4.6rem; line-height: 1; color: rgba(200,105,69,.28); }
+    .testimonial blockquote { margin: 0 0 16px; font-family: var(--serif); font-size: 1.09rem; font-style: italic; color: var(--green-3); line-height: 1.55; }
+    .testimonial footer { display: flex; align-items: center; gap: 11px; }
+    .avatar-initial { width: 40px; height: 40px; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: .82rem; flex: none; }
+    .avatar-initial.terra { background: var(--terracotta); }
+    .testimonial strong { display: block; font-size: .9rem; color: var(--ink); }
+    .testimonial span { display: block; font-size: .78rem; color: var(--muted); }
+
+    .check-list { list-style: none; padding: 0; display: grid; gap: 11px; }
+    .check-list li { display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: start; margin: 0; font-size: .93rem; color: var(--muted); }
+    .check-list .check { width: 22px; height: 22px; margin-top: 2px; }
+
+    /* Divulgación */
+    .highlight-card { background: linear-gradient(150deg, var(--green-3), #275d47); color: #f9f5ea; border-radius: var(--radius); padding: clamp(24px, 3.2vw, 32px); box-shadow: var(--shadow); min-width: 0; }
+    .feature-list li > div { min-width: 0; overflow-wrap: anywhere; }
+    .highlight-card h3 { color: #fff; }
+    .highlight-card p { color: rgba(255,255,255,.8); }
+    .feature-list { list-style: none; padding: 0; display: grid; gap: 15px; margin: 20px 0 0; }
+    .feature-list li { display: flex; gap: 12px; align-items: flex-start; margin: 0; }
+    .feature-list .icon { color: var(--gold); width: 20px; height: 20px; margin-top: 4px; }
+    .feature-list strong { display: block; color: #fff; font-size: .93rem; }
+    .feature-list span { display: block; color: rgba(255,255,255,.72); font-size: .82rem; }
+    .preview-mock { border-radius: 20px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); box-shadow: var(--shadow-sm); align-self: stretch; display: flex; flex-direction: column; }
+    .mock-bar { display: flex; align-items: center; gap: 6px; padding: 11px 14px; background: #ede7d9; border-bottom: 1px solid var(--line); }
+    .mock-bar i { width: 8px; height: 8px; border-radius: 50%; background: #c9bea8; display: block; }
+    .mock-bar i:first-child { background: var(--terracotta); }
+    .mock-bar i:nth-child(2) { background: var(--gold); }
+    .mock-body { padding: 24px 22px; display: grid; gap: 14px; flex: 1; }
+    .mock-hero { height: 72px; border-radius: 12px; background: linear-gradient(120deg, var(--green-2), #74a589); }
+    .mock-line { height: 9px; border-radius: 99px; background: #e7e0d1; }
+    .mock-line.short { width: 58%; }
+    .mock-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 2px; }
+    .mock-cards span { height: 50px; border-radius: 10px; background: #f0eadc; display: block; }
+    .preview-caption { padding: 14px 18px 17px; border-top: 1px solid var(--line); }
+    .preview-caption strong { display: block; font-family: var(--serif); color: var(--green); }
+    .preview-caption span { font-size: .82rem; color: var(--muted); }
+
+    .icon-card { text-align: left; }
+    .icon-card .icon-wrap { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; background: rgba(31,77,58,.09); color: var(--green); margin-bottom: 13px; }
+    .icon-card .icon-wrap .icon { width: 23px; height: 23px; }
+    .icon-card h3 { font-size: 1.12rem; margin-bottom: 6px; }
+    .icon-card p { color: var(--muted); font-size: .9rem; }
+
+    /* Evaluación */
+    .list-block h3 { font-size: 1.18rem; margin-bottom: 12px; }
+    .list-block ul { color: var(--muted); font-size: .93rem; }
+    .list-block li::marker { color: var(--terracotta); }
+    .sustain .icon { width: 26px; height: 26px; color: var(--green-2); margin-bottom: 10px; }
+    .sustain h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .sustain p { color: var(--muted); font-size: .9rem; }
+    .sustain ul { color: var(--muted); font-size: .88rem; padding-left: 1.1rem; }
+
+    /* Reflexión */
+    .reflection { display: grid; grid-template-columns: minmax(220px, .72fr) minmax(0, 1.52fr); border-radius: 26px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); }
+    .reflection-side { background: linear-gradient(160deg, #4b3665, #2f6c67); color: #fff; padding: clamp(24px, 3.4vw, 36px); display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; }
+    .reflection-side::after { content: ""; position: absolute; width: 190px; height: 190px; border-radius: 50%; border: 1px solid rgba(255,255,255,.15); left: -60px; bottom: -90px; }
+    .reflection-side h3 { color: #fff; font-size: 1.85rem; margin-bottom: 8px; }
+    .reflection-side p { color: rgba(255,255,255,.8); font-size: .92rem; }
+    .reflection-main { background: var(--surface); padding: clamp(24px, 3.4vw, 38px); }
+    .reflection-main > p { color: var(--muted); }
+    .reflection-main ul { color: var(--muted); font-size: .93rem; margin-bottom: 18px; }
+    .reflection-main blockquote { margin: 22px 0 0; padding: 16px 18px; border-left: 3px solid var(--gold); background: rgba(238,244,238,.65); border-radius: 0 14px 14px 0; font-family: var(--serif); font-style: italic; color: var(--green-3); font-size: 1.04rem; }
+    .thanks { background: #f2ece0; border-radius: 16px; padding: 18px 20px; margin-top: 18px; }
+    .thanks h3 { font-size: 1.16rem; margin-bottom: 8px; }
+    .thanks p { font-size: .88rem; color: var(--muted); }
+
+    .rec-card { border-top: 4px solid var(--green-2); }
+    .rec-card.terra { border-top-color: var(--terracotta); }
+    .rec-card h3 { font-size: 1.16rem; }
+
+    /* Referencias */
+    .refs-list { list-style: none; padding: 0; display: grid; gap: 13px; }
+    .refs-list li { margin: 0; padding-left: 17px; position: relative; color: var(--muted); font-size: .91rem; overflow-wrap: anywhere; }
+    .refs-list li::before { content: ""; position: absolute; left: 0; top: .63em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+    .refs-list em { color: var(--ink); }
+    .resource-list { list-style: none; padding: 0; display: grid; gap: 10px; }
+    .resource-list li { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin: 0; font-size: .9rem; }
+    .resource-link { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; text-decoration: none; color: var(--green); }
+    .resource-link:hover { text-decoration: underline; }
+
+    /* Team */
+    .team-card { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .team-photo { width: 112px; height: 112px; border-radius: 50%; overflow: hidden; border: 5px solid #fff; box-shadow: 0 10px 22px rgba(25,61,47,.17); margin-bottom: 15px; background: #e9e1d2; }
+    .team-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+    .team-card h3 { font-size: 1.25rem; margin-bottom: 4px; }
+    .team-role { font-size: .79rem; font-weight: 800; color: var(--terracotta); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 11px; }
+    .team-card p { color: var(--muted); font-size: .89rem; }
+    .team-card .btn { margin-top: auto; padding: 9px 15px; font-size: .82rem; }
+
+    /* Footer */
+    .site-footer { background: var(--green-3); color: rgba(255,255,255,.78); padding: 52px 0 24px; margin-top: 0; }
+    .site-footer h3 { color: #fff; font-size: 1.05rem; margin-bottom: 13px; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1.1fr; gap: 36px; }
+    .footer-brand { display: flex; align-items: center; gap: 11px; margin-bottom: 13px; }
+    .footer-brand .brand-mark { width: 38px; height: 38px; border-radius: 11px; background: rgba(255,255,255,.1); color: var(--gold); box-shadow: none; }
+    .footer-brand strong { color: #fff; font-family: var(--serif); font-size: 1.25rem; }
+    .site-footer p { font-size: .88rem; color: rgba(255,255,255,.7); }
+    .footer-links { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 7px 18px; }
+    .footer-links li { margin: 0; }
+    .site-footer a { color: rgba(255,255,255,.82); text-decoration: none; font-size: .88rem; }
+    .site-footer a:hover { color: var(--gold); text-decoration: underline; }
+    .footer-contact { list-style: none; padding: 0; display: grid; gap: 10px; }
+    .footer-contact li { display: flex; gap: 9px; align-items: flex-start; margin: 0; font-size: .88rem; color: rgba(255,255,255,.78); }
+    .footer-contact .icon { width: 17px; height: 17px; color: var(--gold); margin-top: 4px; }
+    .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; border-top: 1px solid rgba(255,255,255,.13); margin-top: 36px; padding-top: 18px; font-size: .78rem; color: rgba(255,255,255,.54); }
+
+    .to-top {
+      position: fixed; right: 20px; bottom: 20px; z-index: 90;
+      width: 44px; height: 44px; border: 0; border-radius: 50%; cursor: pointer;
+      display: grid; place-items: center; color: #fff; background: var(--green);
+      box-shadow: 0 10px 22px rgba(25,61,47,.28);
+      opacity: 0; transform: translateY(12px); pointer-events: none;
+      transition: opacity .22s ease, transform .22s ease, background .2s ease;
+    }
+    .to-top.visible { opacity: 1; transform: none; pointer-events: auto; }
+    .to-top:hover { background: var(--green-2); }
+    .to-top .icon { width: 20px; height: 20px; }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 1020px) {
+      .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(260px, .7fr); gap: 32px; }
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .team-grid, .gallery { gap: 16px; }
+      .nav-links a { padding: 7px 9px; font-size: .84rem; }
+    }
+
+    @media (max-width: 860px) {
+      .header-inner { align-items: flex-start; flex-direction: column; gap: 9px; padding: 11px 0 10px; }
+      .header-inner nav { width: 100%; min-width: 0; }
+      .nav-links { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; width: 100%; max-width: 100%; padding-bottom: 3px; scrollbar-width: none; }
+      .nav-links::-webkit-scrollbar { display: none; }
+      .hero { padding-top: 34px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero-art { min-height: 330px; max-width: 520px; width: 100%; margin-inline: auto; }
+      .hero-emblem { width: min(55%, 220px); }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-2, .grid-3, .gallery { grid-template-columns: minmax(0, 1fr); }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .gallery-card:last-child { grid-column: 1 / -1; }
+      .program-card, .reflection { grid-template-columns: minmax(0, 1fr); }
+      .reflection-side { min-height: 190px; }
+      .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
+      .footer-grid > :first-child { grid-column: 1 / -1; }
+      .team-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .section { scroll-margin-top: 112px; }
+    }
+
+    @media (max-width: 620px) {
+      .wrap { width: calc(100% - 28px); }
+      body { font-size: 15.5px; }
+      .brand-text span { display: none; }
+      .hero-badge { padding: 8px 10px; font-size: .7rem; max-width: 185px; }
+      .hero-badge-top { top: 14px; left: 14px; }
+      .hero-badge-bottom { right: 14px; bottom: 14px; }
+      .hero-badge img { width: 30px; height: 30px; }
+      .hero-art { min-height: 300px; border-radius: 24px; padding: 18px; }
+      .stat { padding: 14px; }
+      .stat strong { font-size: 1.4rem; }
+      .stat span { font-size: .77rem; }
+      .section-head { grid-template-columns: 38px minmax(0, 1fr); gap: 12px; }
+      .section-head h2 { font-size: clamp(1.6rem, 7vw, 1.95rem); overflow-wrap: break-word; }
+      .section-num { width: 38px; height: 38px; border-radius: 11px; font-size: 1.05rem; }
+      .card { border-radius: 18px; padding: 18px; }
+      .gallery { grid-template-columns: minmax(0, 1fr); }
+      .gallery-card:last-child { grid-column: auto; }
+      .method-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      .team-grid { grid-template-columns: minmax(0, 1fr); }
+      .team-card { padding: 22px; }
+      .footer-grid { grid-template-columns: minmax(0, 1fr); }
+      .footer-links { grid-template-columns: 1fr 1fr; }
+      .hero-actions .btn { flex: 1 1 100%; }
+      .chip { font-size: .8rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Iconos SVG (sprite) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h7a3 3 0 0 1 3 3v13a3 3 0 0 0-3-3H2Z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a3 3 0 0 1 3-3h7Z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 22V10"/><path d="M12 10C12 5 8 4 4 4c0 5 4 7 8 6Z"/><path d="M12 13c0-4 3-6 8-6 0 4-3 7-8 6Z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4Z"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h3v6H5a1 1 0 0 1-1-1Z"/><path d="M20 14h-3v6h2a1 1 0 0 0 1-1Z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v3h-3M14 20h3M20 20h1"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 20h20"/></symbol>
+    <symbol id="i-radio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7.8 16.2a6 6 0 0 1 0-8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 19.1a10 10 0 0 1 0-14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5Z"/><path d="M6 11.5V17c3 2 9 2 12 0v-5.5M22 9v6"/></symbol>
+    <symbol id="i-calendar2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 9h18"/><path d="M8 13h2M14 13h2M8 17h2M14 17h2"/></symbol>
+    <symbol id="i-pages" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></symbol>
+    <symbol id="i-seed" viewBox="0 0 24 24"><path d="M12 22V10"/><path d="M12 10c0-4 3-7 8-7 0 5-3 8-8 8Z"/><path d="M12 15c0-3-2-5-6-5 0 4 2 6 6 6Z"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M10 7H6a3 3 0 0 0-3 3v1a3 3 0 0 0 3 3h2v1a2 2 0 0 1-2 2H5"/><path d="M21 7h-4a3 3 0 0 0-3 3v1a3 3 0 0 0 3 3h2v1a2 2 0 0 1-2 2h-1"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M11 13V5a1.5 1.5 0 0 1 3 0v6"/><path d="M14 11V4.5a1.5 1.5 0 0 1 3 0V12"/><path d="M17 11.5V6.5a1.5 1.5 0 0 1 3 0V15a7 7 0 0 1-7 7h-1a7 7 0 0 1-7-7v-2.5a1.5 1.5 0 0 1 3 0V14"/><path d="M8 12V6a1.5 1.5 0 0 1 3 0v6"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="Semillas de Vida, inicio">
+        <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-leaf"/></svg></span>
+        <span class="brand-text">
+          <strong>Semillas de Vida</strong>
+          <span>Portafolio final · Eje 4</span>
+        </span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="#contexto">Contexto</a></li>
+          <li><a href="#practica">Práctica</a></li>
+          <li><a href="#evidencias">Evidencias</a></li>
+          <li><a href="#divulgacion">Divulgación</a></li>
+          <li><a href="#evaluacion">Evaluación</a></li>
+          <li><a href="#reflexion">Reflexión</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-principal">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow"><svg class="icon"><use href="#i-leaf"/></svg> Eje 4 · Educación Sostenible y Ecosofía</span>
+            <p class="hero-kicker">Portafolio Final de la Práctica Educativa</p>
+            <h1 id="titulo-principal">Semillas <em>de Vida</em></h1>
+            <p class="hero-subtitle">Aprendizaje y Ecosofía para la transformación comunitaria en San Jacinto, Bolívar</p>
+            <p class="hero-quote">“Recuperando saberes ancestrales para sembrar futuro”</p>
+            <div class="meta-chips" aria-label="Datos generales">
+              <span class="chip"><svg class="icon"><use href="#i-users"/></svg> Grupo 33-34</span>
+              <span class="chip"><svg class="icon"><use href="#i-calendar"/></svg> Mayo 2025</span>
+              <span class="chip"><svg class="icon"><use href="#i-pin"/></svg> San Jacinto, Bolívar</span>
             </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contexto">Explorar el portafolio <svg class="icon"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-ghost" href="#evidencias">Ver evidencias <svg class="icon"><use href="#i-play"/></svg></a>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Emblema comunitario de Semillas de Vida">
+            <div class="hero-emblem">
+              <img src="assets/logo-comunidad.webp" width="1273" height="1217" alt="Emblema comunitario de Semillas de Vida: árbol de raíces profundas">
+            </div>
+            <div class="hero-badge hero-badge-top">
+              <img src="assets/logo-universidad.webp" width="225" height="225" alt="">
+              <div><strong>Práctica educativa</strong><span>Maestría · Seminario III</span></div>
+            </div>
+            <div class="hero-badge hero-badge-bottom">
+              <svg class="icon"><use href="#i-pin"/></svg>
+              <div><strong>San Jacinto</strong><span>Bolívar, Colombia</span></div>
+            </div>
+          </div>
         </div>
+
+        <div class="stats" aria-label="Datos clave de la práctica">
+          <div class="stat"><strong>6°–11°</strong><span>Estudiantes participantes</span></div>
+          <div class="stat"><strong>6 semanas</strong><span>Duración de la práctica</span></div>
+          <div class="stat"><strong>2</strong><span>Sesiones vivenciales por semana</span></div>
+          <div class="stat"><strong>2025</strong><span>Mayo · San Jacinto, Bolívar</span></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Navigation -->
-    <nav class="sticky top-0 bg-primary text-white shadow-lg z-10">
-        <div class="container mx-auto px-4">
-            <ul class="flex overflow-x-auto py-4 space-x-8">
-                <li><a href="#contexto" class="hover:text-secondary font-medium">Contexto</a></li>
-                <li><a href="#practica" class="hover:text-secondary font-medium">Práctica Educativa</a></li>
-                <li><a href="#evidencias" class="hover:text-secondary font-medium">Evidencias</a></li>
-                <li><a href="#divulgacion" class="hover:text-secondary font-medium">Divulgación</a></li>
-                <li><a href="#evaluacion" class="hover:text-secondary font-medium">Evaluación</a></li>
-                <li><a href="#reflexion" class="hover:text-secondary font-medium">Reflexión</a></li>
+    <!-- 1. CONTEXTO -->
+    <section class="section" id="contexto" aria-labelledby="t-contexto">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">1</span>
+          <div>
+            <span class="eyebrow">Contextualización</span>
+            <h2 id="t-contexto">Contextualización general</h2>
+            <p>San Jacinto, Bolívar: un territorio de saberes, tradición Zenú y desafíos ambientales que esta práctica buscó leer desde la escuela.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <p class="card-kicker">Territorio de saberes</p>
+            <h3>San Jacinto, Bolívar: Territorio de Saberes</h3>
+            <p>San Jacinto, reconocido como <strong>“Pueblo de la Gaita y las Artesanías”</strong> (Radio Nacional, 2021), enfrenta desafíos críticos de desconexión cultural y ambiental:</p>
+            <ul>
+              <li>Pérdida de tradiciones Zenú en nuevas generaciones.</li>
+              <li>Degradación de suelos por prácticas agrícolas no sostenibles.</li>
+              <li>78% de jóvenes reportan bajo conocimiento de medicina tradicional (Encuesta local, 2025).</li>
             </ul>
-        </div>
-    </nav>
+            <div class="highlight mt-24">
+              <p class="quote-line">“Nuestros abuelos sabían leer la tierra como libro, hoy los jóvenes apenas la ven como piso”.<cite>— Elsa Graciela Pacheco Olivera, 74 años</cite></p>
+            </div>
+          </div>
 
-    <!-- Main Content -->
-    <main class="container mx-auto px-4 py-12">
-        <!-- Context Section -->
-        <section id="contexto" class="mb-20">
-            <div class="flex items-center mb-8">
-                <div class="h-1 bg-secondary flex-grow"></div>
-                <h2 class="text-3xl font-bold text-center px-4 text-primary">1. Contextualización General</h2>
-                <div class="h-1 bg-secondary flex-grow"></div>
-            </div>
-            
-            <div class="grid md:grid-cols-2 gap-8 mb-12">
-                <div>
-                    <h3 class="text-xl font-semibold text-accent mb-4">San Jacinto Bolívar: Territorio de Saberes</h3>
-                    <p class="mb-4 text-gray-700">San Jacinto, reconocido como "Pueblo de la Gaita y las Artesanías" (Radio Nacional, 2021), enfrenta desafíos críticos de desconexión cultural y ambiental:</p>
-                    <ul class="list-disc pl-6 mb-6 space-y-2 text-gray-700">
-                        <li>Pérdida de tradiciones Zenú en nuevas generaciones</li>
-                        <li>Degradación de suelos por prácticas agrícolas no sostenibles</li>
-                        <li>78% de jóvenes reportan bajo conocimiento de medicina tradicional (Encuesta local, 2025)</li>
-                    </ul>
-                    <div class="bg-zenu bg-opacity-10 p-4 rounded-lg border-l-4 border-zenu">
-                        <p class="italic text-gray-700">"Nuestros abuelos sabían leer la tierra como libro, hoy los jóvenes apenas la ven como piso" - Elsa Graciela Pacheco Olivera, 74 años</p>
-                    </div>
-                </div>
-                <div class="map-container rounded-lg shadow-lg overflow-hidden">
-    <!-- Mapa de San Jacinto -->
-    <iframe 
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.715427164713!2d-75.1251239!3d9.8297142!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e58cf31a3adda61%3A0x39c551c84f0cfd4c!2sSan%20Jacinto%2C%20Bol%C3%ADvar!5e0!3m2!1ses!2sco!4v1717123456789!5m2!1ses!2sco" 
-        width="100%" 
-        height="100%" 
-        style="border:0;" 
-        allowfullscreen="" 
-        loading="lazy" 
-        referrerpolicy="no-referrer-when-downgrade"
-        class="h-full"
-    >
-    </iframe>
-</div>
-            </div>
-            
-            <div class="bg-white rounded-lg shadow-lg p-6 mb-8">
-                <h3 class="text-xl font-semibold text-accent mb-4">Fundamentos Teóricos</h3>
-                <div class="grid md:grid-cols-3 gap-6">
-                    <div class="border-l-4 border-primary pl-4">
-                        <h4 class="font-semibold text-gray-800">Ecosofía</h4>
-                        <p class="text-gray-600 text-sm">Guattari (2000): Integración de lo ambiental, social y subjetivo</p>
-                    </div>
-                    <div class="border-l-4 border-secondary pl-4">
-                        <h4 class="font-semibold text-gray-800">Pedagogía del Territorio</h4>
-                        <p class="text-gray-600 text-sm">Mejía (2020): Educación arraigada en contextos locales</p>
-                    </div>
-                    <div class="border-l-4 border-zenu pl-4">
-                        <h4 class="font-semibold text-gray-800">Interculturalidad</h4>
-                        <p class="text-gray-600 text-sm">Pérez (2016): Diálogo de saberes académicos y ancestrales</p>
-                    </div>
-                </div>
-            </div>
-            
-            <div>
-                <h3 class="text-xl font-semibold text-accent mb-4">Objetivos de la Práctica</h3>
-                <div class="space-y-4">
-                    <div class="flex items-start">
-                        <div class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center mr-4 mt-1 flex-shrink-0">1</div>
-                        <p class="text-gray-700">Recuperar técnicas agrícolas Zenú mediante diálogo intergeneracional</p>
-                    </div>
-                    <div class="flex items-start">
-                        <div class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center mr-4 mt-1 flex-shrink-0">2</div>
-                        <p class="text-gray-700">Crear archivo vivo audiovisual de saberes tradicionales</p>
-                    </div>
-                    <div class="flex items-start">
-                        <div class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center mr-4 mt-1 flex-shrink-0">3</div>
-                        <p class="text-gray-700">Fortalecer identidad cultural mediante prácticas artísticas colectivas</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Practice Section -->
-        <section id="practica" class="mb-20">
-            <div class="flex items-center mb-8">
-                <div class="h-1 bg-secondary flex-grow"></div>
-                <h2 class="text-3xl font-bold text-center px-4 text-primary">2. Práctica Educativa Aplicada</h2>
-                <div class="h-1 bg-secondary flex-grow"></div>
-            </div>
-            
-            <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-12">
-                <div class="md:flex">
-                    <div class="md:w-1/3 bg-primary text-white p-6">
-                        <h3 class="text-2xl font-bold mb-4">Semillas de Vida</h3>
-                        <p class="mb-4">Programa intercultural de reconexión cultural y ambiental</p>
-                        <div class="space-y-3">
-                            <div class="flex items-start">
-                                <i class="fas fa-users mt-1 mr-3"></i>
-                                <p>Estudiantes 6°-11°, sabedores locales, familias</p>
-                            </div>
-                            <div class="flex items-start">
-                                <i class="fas fa-clock mt-1 mr-3"></i>
-                                <p>6 semanas - 2 sesiones semanales</p>
-                            </div>
-                            <div class="flex items-start">
-                                <i class="fas fa-map-marked-alt mt-1 mr-3"></i>
-                                <p>San Jacinto Bolívar</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="md:w-2/3 p-6">
-                        <h4 class="text-xl font-semibold text-accent mb-4">Metodología Ecosófica</h4>
-                        <div class="grid md:grid-cols-2 gap-6">
-                            <div>
-                                <h5 class="font-semibold text-gray-800 mb-2">Eje Cultural</h5>
-                                <ul class="list-disc pl-5 space-y-1 text-gray-700">
-                                    <li>Círculos de palabra ancestral</li>
-                                    <li>Transmisión oral de saberes</li>
-                                    <li>Tejido de hamacas como práctica pedagógica</li>
-                                </ul>
-                            </div>
-                            <div>
-                                <h5 class="font-semibold text-gray-800 mb-2">Eje Natural</h5>
-                                <ul class="list-disc pl-5 space-y-1 text-gray-700">
-                                    <li>Huertas comunitarias escolares</li>
-                                    <li>Medicina natural con plantas locales</li>
-                                    <li>Arte con elementos naturales</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <h3 class="text-xl font-semibold text-accent mb-4">Fases de Implementación</h3>
-            <div class="grid md:grid-cols-3 gap-6 mb-12">
-                <div class="bg-white p-6 rounded-lg shadow-md border-t-4 border-primary">
-                    <div class="text-primary text-2xl mb-3">1</div>
-                    <h4 class="font-semibold text-lg mb-2">Sentir el Territorio</h4>
-                    <p class="text-gray-600">Se realizan recorridos guiados en entornos naturales locales y mapeo del territorio donde los estudiantes desarrollen la percepción del entorno a través de sus sentidos, deberán ir registrando en un diario reflexivo las problemáticas que evidencien y las emociones que les produzca estar en contacto con el territorio.</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md border-t-4 border-secondary">
-                    <div class="text-secondary text-2xl mb-3">2</div>
-                    <h4 class="font-semibold text-lg mb-2">Escuchar para Recordar</h4>
-                    <p class="text-gray-600">Se fomentan diálogos intergeneracionales con sabedores (tejedoras, agricultores, curanderos, músicos), para compartir sus conocimientos con los estudiantes donde se reconoce el valor de la oralidad como medio fundamental para la transmisión de conocimientos, mediante el verbo, la voz a voz, y la escucha atenta de personas sabedoras.</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md border-t-4 border-zenu">
-                    <div class="text-zenu text-2xl mb-3">3</div>
-                    <h4 class="font-semibold text-lg mb-2">Expresar lo Aprendido</h4>
-                    <p class="text-gray-600">Creación artística colectiva (mural comunitario, canción, podcast, obra de teatro) donde se plasme los aprendizajes adquiridos en las diferentes fases y se reflexione sobre los cambios que podemos iniciar para preservar nuestra identidad cultural y mejorar la relación que tenemos con el entorno.</p>
-                </div>
-            </div>
-            
-            <h3 class="text-xl font-semibold text-accent mb-4">Actividades de Deconstrucción</h3>
-            <div class="overflow-x-auto">
-                <table class="min-w-full bg-white rounded-lg overflow-hidden">
-                    <thead class="bg-primary text-white">
-                        <tr>
-                            <th class="py-3 px-4 text-left">Categoría</th>
-                            <th class="py-3 px-4 text-left">Práctica Tradicional</th>
-                            <th class="py-3 px-4 text-left">Innovación Pedagógica</th>
-                            <th class="py-3 px-4 text-left">Vinculación Zenú</th>
-                        </tr>
-                    </thead>
-                    <tbody class="divide-y divide-gray-200">
-                        <tr>
-                            <td class="py-3 px-4 font-semibold">Cultural</td>
-                            <td class="py-3 px-4">Transmisión escrita</td>
-                            <td class="py-3 px-4">Círculos de palabra ancestral</td>
-                            <td class="py-3 px-4">Oralidad como memoria viva</td>
-                        </tr>
-                        <tr class="bg-gray-50">
-                            <td class="py-3 px-4 font-semibold">Natural</td>
-                            <td class="py-3 px-4">Arte occidental</td>
-                            <td class="py-3 px-4">Naturaleza como lienzo</td>
-                            <td class="py-3 px-4">Conexión espiritual con la tierra</td>
-                        </tr>
-                        <tr>
-                            <td class="py-3 px-4 font-semibold">Económico</td>
-                            <td class="py-3 px-4">Emprendimiento neoliberal</td>
-                            <td class="py-3 px-4">Tejido de hamacas</td>
-                            <td class="py-3 px-4">Economía solidaria</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-
-        <!-- Evidence Section -->
-        <section id="evidencias" class="mb-20">
-            <div class="flex items-center mb-8">
-                <div class="h-1 bg-secondary flex-grow"></div>
-                <h2 class="text-3xl font-bold text-center px-4 text-primary">3. Evidencias de la Aplicación</h2>
-                <div class="h-1 bg-secondary flex-grow"></div>
-            </div>
-            
-            <div class="mb-12">
-                <h3 class="text-xl font-semibold text-accent mb-6">Galería Multimedia</h3>
-                <div class="grid md:grid-cols-3 gap-6">
-                  <div class="bg-white rounded-lg shadow-md overflow-hidden">
-    <div class="bg-gray-200 w-full h-48 overflow-hidden">
-        <img 
-            src="https://drive.google.com/thumbnail?id=1_b7lOx14q9zeJ76080ZWsMmSqICVlaeN" 
-            alt="Taller de Tejido Zenú"
-            class="w-full h-full object-cover">
-    </div>
-
-    <div class="p-4">
-        <h4 class="font-semibold mb-2">Taller de Tejido Zenú</h4>
-        <p class="text-gray-600 text-sm">Sabedora enseñando técnicas tradicionales a estudiantes</p>
-    </div>
-</div>
-
-                   <div class="bg-white rounded-lg shadow-md overflow-hidden">
-    <!-- Video embebido en lugar del ícono -->
-    <div class="aspect-video w-full bg-black">
-        <iframe 
-            class="w-full h-full"
-            src="https://www.youtube.com/embed/CH8tE1fpZNg"
-            title="Círculo de la Palabra"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen>
-        </iframe>
-    </div>
-
-    <!-- Título y descripción -->
-    <div class="p-4">
-        <h4 class="font-semibold mb-2">Círculo de la Palabra</h4>
-        <p class="text-gray-600 text-sm"> Relato de Jose Eustacio Acuña Olivera muy significativo sobre cómo de manera sostenible las familias practicaban la agricultura, la panadería, artesanía y la caza en San Jacinto, Bolívar.</p>
-    </div>
-</div>
-
-                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
-                        <div class="h-48 bg-gray-200 flex items-center justify-center">
-                            <i class="fas fa-microphone text-4xl text-gray-400"></i>
-                        </div>
-                        <div class="p-4">
-                            <h4 class="font-semibold mb-2">Podcast Comunitario en construcción</h4>
-                            <p class="text-gray-600 text-sm">Testimonios sobre medicina tradicional</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="mb-12">
-                <h3 class="text-xl font-semibold text-accent mb-6">Testimonios Clave</h3>
-                <div class="grid md:grid-cols-2 gap-6">
-                    <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-secondary">
-                        <div class="flex items-center mb-4">
-                            <div class="bg-gray-200 rounded-full w-12 h-12 flex items-center justify-center mr-4">
-                                <i class="fas fa-user text-gray-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-semibold">Sofía, 15 años</h4>
-                                <p class="text-gray-600 text-sm">Estudiante participante</p>
-                            </div>
-                        </div>
-                        <p class="italic text-gray-700">"Nunca había hablado tanto con mi abuela hasta estos talleres. Ahora sé que las plantas de nuestro patio son medicina"</p>
-                    </div>
-                    <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-primary">
-                        <div class="flex items-center mb-4">
-                            <div class="bg-gray-200 rounded-full w-12 h-12 flex items-center justify-center mr-4">
-                                <i class="fas fa-user text-gray-600"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-semibold">Don José Lora reyes (el pollo), 64 años</h4>
-                                <p class="text-gray-600 text-sm">Sabedor local</p>
-                            </div>
-                        </div>
-                        <p class="italic text-gray-700">"Por fin los jóvenes preguntan cómo sembramos antes, sin químicos. Eso vale más que cualquier pago"</p>
-                    </div>
-                </div>
-            </div>
-            
-            <div>
-                <h3 class="text-xl font-semibold text-accent mb-6">Consentimientos Informados</h3>
-                <div class="bg-white p-6 rounded-lg shadow-md">
-                    <div class="flex items-center">
-                        <i class="fas fa-file-signature text-2xl text-primary mr-4"></i>
-                        <div>
-                            <h4 class="font-semibold">Proceso Ético Documentado</h4>
-                            <p class="text-gray-600">Todos los participantes firmaron consentimientos adaptados culturalmente, incluyendo:</p>
-                        </div>
-                    </div>
-                    <ul class="list-disc pl-10 mt-4 space-y-2 text-gray-700">
-                        <li>Versión en lenguaje sencillo para población rural</li>
-                        <li>Opción de firma simbólica para no alfabetizados</li>
-                        <li>Explicación audiovisual de derechos de participación</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- Dissemination Section -->
-        <section id="divulgacion" class="mb-20">
-            <div class="flex items-center mb-8">
-                <div class="h-1 bg-secondary flex-grow"></div>
-                <h2 class="text-3xl font-bold text-center px-4 text-primary">4. Formato de Divulgación</h2>
-                <div class="h-1 bg-secondary flex-grow"></div>
-            </div>
-            
-            <div class="grid md:grid-cols-2 gap-8 mb-12">
-                <div>
-                    <h3 class="text-xl font-semibold text-accent mb-4">Plataforma Digital Integral</h3>
-                    <p class="mb-6 text-gray-700">Sitio web responsive diseñado en Google Sites para garantizar acceso incluso con conexiones limitadas:</p>
-                    
-                    <div class="bg-gray-800 text-white p-6 rounded-lg mb-6">
-                        <h4 class="font-semibold text-lg mb-4">Contenidos Destacados</h4>
-                        <ul class="space-y-3">
-                            <li class="flex items-start">
-                                <i class="fas fa-play-circle text-secondary mt-1 mr-3"></i>
-                                <span>Video documental "Semillas que Germinan" (15 min)</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-headphones text-secondary mt-1 mr-3"></i>
-                                <span>Podcast serie "Voces del San Jacinto que Resiste"</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-download text-secondary mt-1 mr-3"></i>
-                                <span>Guías descargables para replicar la experiencia</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-qrcode text-secondary mt-1 mr-3"></i>
-                                <span>Acceso mediante QR en espacios comunitarios</span>
-                            </li>
-                        </ul>
-                    </div>
-                    
-                    <a href="#" class="inline-flex items-center px-6 py-3 bg-primary text-white rounded-lg font-medium hover:bg-primary-dark transition">
-                        <i class="fas fa-external-link-alt mr-2"></i>
-                        Ver sitio de divulgación
-                    </a>
-                </div>
-                <div class="bg-white p-4 rounded-lg shadow-lg border border-gray-200 flex items-center justify-center">
-                    <div class="text-center">
-                        <div class="mx-auto bg-gray-200 w-full h-48 mb-4 flex items-center justify-center rounded">
-                            <i class="fas fa-laptop text-5xl text-gray-500"></i>
-                        </div>
-                        <h4 class="font-semibold mb-2">Preview del Sitio Web</h4>
-                        <p class="text-gray-600 text-sm">Diseño accesible y amigable para toda la comunidad</p>
-                    </div>
-                </div>
-            </div>
-            
-            <h3 class="text-xl font-semibold text-accent mb-4">Estrategia de Apropiación Comunitaria</h3>
-            <div class="grid md:grid-cols-4 gap-6">
-                <div class="bg-white p-4 rounded-lg shadow text-center">
-                    <div class="text-secondary text-3xl mb-3">
-                        <i class="fas fa-bullhorn"></i>
-                    </div>
-                    <h4 class="font-semibold mb-2">Radios Comunitarias</h4>
-                    <p class="text-gray-600 text-sm">Cápsulas informativas en emisoras locales</p>
-                </div>
-                <div class="bg-white p-4 rounded-lg shadow text-center">
-                    <div class="text-primary text-3xl mb-3">
-                        <i class="fas fa-chalkboard-teacher"></i>
-                    </div>
-                    <h4 class="font-semibold mb-2">Talleres Multiplicadores</h4>
-                    <p class="text-gray-600 text-sm">Formación de replicadores en veredas</p>
-                </div>
-                <div class="bg-white p-4 rounded-lg shadow text-center">
-                    <div class="text-zenu text-3xl mb-3">
-                        <i class="fas fa-calendar-alt"></i>
-                    </div>
-                    <h4 class="font-semibold mb-2">Feria Anual</h4>
-                    <p class="text-gray-600 text-sm">Exposición de resultados a la comunidad</p>
-                </div>
-                <div class="bg-white p-4 rounded-lg shadow text-center">
-                    <div class="text-secondary text-3xl mb-3">
-                        <i class="fas fa-book"></i>
-                    </div>
-                    <h4 class="font-semibold mb-2">Cartilla Pedagógica</h4>
-                    <p class="text-gray-600 text-sm">Guía impresa para contextos sin internet</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Evaluation Section -->
-        <section id="evaluacion" class="mb-20">
-            <div class="flex items-center mb-8">
-                <div class="h-1 bg-secondary flex-grow"></div>
-                <h2 class="text-3xl font-bold text-center px-4 text-primary">5. Evaluación y Sostenibilidad</h2>
-                <div class="h-1 bg-secondary flex-grow"></div>
-            </div>
-            
-            <div class="grid md:grid-cols-2 gap-8 mb-12">
-                <div>
-                    <h3 class="text-xl font-semibold text-accent mb-4">Sistema de Evaluación Participativa</h3>
-                    <div class="space-y-6">
-                        <div>
-                            <h4 class="font-semibold text-gray-800 mb-2">Indicadores Cualitativos</h4>
-                            <ul class="list-disc pl-6 text-gray-700 space-y-1">
-                                <li>Cambio en narrativas juveniles sobre territorio (análisis de dibujos pre/post)</li>
-                                <li>Número de prácticas ancestrales recuperadas</li>
-                                <li>Percepción de conexión cultural (escala Likert)</li>
-                            </ul>
-                        </div>
-                        <div>
-                            <h4 class="font-semibold text-gray-800 mb-2">Indicadores Cuantitativos</h4>
-                            <ul class="list-disc pl-6 text-gray-700 space-y-1">
-                                <li>85% de asistencia promedio a talleres</li>
-                                <li>12 sabedores locales involucrados</li>
-                                <li>3 huertas escolares establecidas</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <h3 class="text-xl font-semibold text-accent mb-4">Cronograma</h3>
-                    <div class="bg-white p-4 rounded-lg shadow-md">
-                        <div class="overflow-x-auto">
-                            <table class="min-w-full">
-                                <thead class="bg-gray-100">
-                                    <tr>
-                                        <th class="py-2 px-3 text-left">Fase</th>
-                                        <th class="py-2 px-3 text-left">Mayo 2025</th>
-                                        <th class="py-2 px-3 text-left">Jun-Jul</th>
-                                        <th class="py-2 px-3 text-left">Agosto 2025</th>
-                                    </tr>
-                                </thead>
-                                <tbody class="divide-y divide-gray-200">
-                                    <tr>
-                                        <td class="py-2 px-3">Diagnóstico</td>
-                                        <td class="py-2 px-3"><i class="fas fa-check text-primary"></i></td>
-                                        <td class="py-2 px-3"></td>
-                                        <td class="py-2 px-3"></td>
-                                    </tr>
-                                    <tr>
-                                        <td class="py-2 px-3">Talleres</td>
-                                        <td class="py-2 px-3"></td>
-                                        <td class="py-2 px-3"><i class="fas fa-check text-primary"></i></td>
-                                        <td class="py-2 px-3"></td>
-                                    </tr>
-                                    <tr>
-                                        <td class="py-2 px-3">Sistematización</td>
-                                        <td class="py-2 px-3"></td>
-                                        <td class="py-2 px-3"></td>
-                                        <td class="py-2 px-3"><i class="fas fa-check text-primary"></i></td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                        <p class="text-sm text-gray-600 mt-3">* Sujeto a cambios por cualquier imprevisto</p>
-                    </div>
-                </div>
-            </div>
-            
-            <h3 class="text-xl font-semibold text-accent mb-4">Plan de Sostenibilidad</h3>
-            <div class="grid md:grid-cols-3 gap-6">
-                <div class="bg-white p-6 rounded-lg shadow-md">
-                    <div class="text-primary text-2xl mb-3">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h4 class="font-semibold text-lg mb-2">Alianzas Estratégicas</h4>
-                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
-                        <li>Acuerdo con la Junta de Acción Comunal</li>
-                        <li>Vinculación al PEI de 3 escuelas</li>
-                    </ul>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md">
-                    <div class="text-secondary text-2xl mb-3">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h4 class="font-semibold text-lg mb-2">Formación de Multiplicadores</h4>
-                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
-                        <li>8 jóvenes líderes capacitados</li>
-                        <li>Guías metodológicas locales</li>
-                    </ul>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md">
-                    <div class="text-zenu text-2xl mb-3">
-                        <i class="fas fa-seedling"></i>
-                    </div>
-                    <h4 class="font-semibold text-lg mb-2">Proyección a Largo Plazo</h4>
-                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
-                        <li>Banco de semillas comunitario</li>
-                        <li>Ruta ecoturística pedagógica</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- Reflection Section -->
-        <section id="reflexion" class="mb-20">
-            <div class="flex items-center mb-8">
-                <div class="h-1 bg-secondary flex-grow"></div>
-                <h2 class="text-3xl font-bold text-center px-4 text-primary">6. Reflexión Final</h2>
-                <div class="h-1 bg-secondary flex-grow"></div>
-            </div>
-            
-            <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-12">
-                <div class="md:flex">
-                    <div class="md:w-1/3 bg-zenu text-white p-6 flex items-center">
-                        <div>
-                            <h3 class="text-2xl font-bold mb-4">Aprendizajes Clave</h3>
-                            <p>Lo que San Jacinto nos enseñó</p>
-                        </div>
-                    </div>
-                    <div class="md:w-2/3 p-6">
-                        <div class="prose max-w-none">
-                            <p class="mb-4">Esta práctica nos reveló que la verdadera innovación pedagógica no está en la tecnología, sino en la capacidad de <strong>escuchar el latido del territorio</strong>. San Jacinto, con su resistencia cultural silenciosa, nos mostró caminos que los libros no enseñan:</p>
-                            
-                            <ul class="list-disc pl-6 mb-4 space-y-2">
-                                <li>La educación sostenible debe ser como la ceiba: <em>arraigada en lo local, flexible ante los cambios, y con ramas que acojan a todos</em>.</li>
-                                <li>Los saberes ancestrales no son "tradición" sino <strong>tecnología social probada</strong> durante siglos.</li>
-                                <li>La evaluación auténtica ocurre cuando los abuelos reconocen en sus nietos el respeto por la tierra.</li>
-                            </ul>
-                            
-                            <blockquote class="border-l-4 border-secondary pl-4 my-4 italic text-gray-700">
-                                "Aprendimos a descubrir el valor de caminar lento, mirar con el corazón y enseñar desde el sentir. Nos reconectamos con la naturaleza como maestra, con la comunidad como raíz y con la educación como un acto vivo de transformación"
-                            </blockquote>
-								    <div class="mt-8 bg-gray-100 p-6 rounded-lg shadow-inner">
-          <h3 class="text-xl font-semibold text-accent mb-4">Agradecimientos Éticos</h3>
-          <p class="text-gray-700 text-sm mb-2">
-            Queremos expresar nuestra gratitud profunda a los sabedores y sabedoras de San Jacinto Bolívar que compartieron su palabra, su historia y su sentir con nosotros. Su generosidad es la raíz de este proceso educativo.
-          </p>
-          <p class="text-gray-700 text-sm mb-2">
-            En especial agradecemos al señor <strong>José Eustacio Acuña Olivera</strong> por su valioso relato audiovisual, y a las familias que participaron en los círculos de palabra, caminatas y talleres comunitarios.
-          </p>
-          <p class="text-gray-700 text-sm">
-            Todo el proceso se realizó con consentimiento informado adaptado culturalmente, garantizando el respeto por los derechos y la dignidad de cada participante.
-          </p>
-        </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <h3 class="text-xl font-semibold text-accent mb-6">Recomendaciones</h3>
-            <div class="grid md:grid-cols-2 gap-6">
-                <div class="bg-white p-6 rounded-lg shadow-md">
-                    <h4 class="font-semibold text-lg mb-3 text-primary">Para la Comunidad Educativa</h4>
-                    <ul class="list-disc pl-5 text-gray-700 space-y-2">
-                        <li>Institucionalizar los círculos de palabra como práctica pedagógica mensual</li>
-                        <li>Crear un consejo intergeneracional de saberes locales</li>
-                        <li>Documentar procesos en formatos accesibles (audiovisual, pictográfico)</li>
-                    </ul>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md">
-                    <h4 class="font-semibold text-lg mb-3 text-secondary">Para Políticas Públicas</h4>
-                    <ul class="list-disc pl-5 text-gray-700 space-y-2">
-                        <li>Reconocer horas curriculares para sabedores tradicionales</li>
-                        <li>Incluir indicadores culturales en evaluaciones institucionales</li>
-                        <li>Fondos concursables para prácticas pedagógicas ecosóficas</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-                   <!-- References Section -->
-            <section class="mb-20">
-                <div class="flex items-center mb-8">
-                    <div class="h-1 bg-secondary flex-grow"></div>
-                    <h2 class="text-3xl font-bold text-center px-4 text-primary">7. Referencias</h2>
-                    <div class="h-1 bg-secondary flex-grow"></div>
-                </div>
-
-                <div class="bg-white rounded-lg shadow-lg p-6">
-                    <div class="grid md:grid-cols-2 gap-8">
-    <!-- REFERENCIAS BIBLIOGRÁFICAS -->
-    <div>
-	
-        <h3 class="text-xl font-semibold text-accent mb-4">Bibliográficas</h3>
-        <ul class="space-y-3 text-gray-700">
-            <li class="flex items-start">
-                <span class="text-primary mr-2">•</span>
-                <span>Guattari, F. (2000). <em>Las tres ecologías</em>. Pre-Textos.</span>
-            </li>
-            <li class="flex items-start">
-                <span class="text-primary mr-2">•</span>
-                <span>Mejía, M. (2020). <em>Educación(es) en la(s) globalización(es)</em>. Desde Abajo.</span>
-            </li>
-            <li class="flex items-start">
-                <span class="text-primary mr-2">•</span>
-                <span>Pérez, M. (2016). <em>La Educación Intercultural</em>. Recuperado de https://www.redalyc.org</span>
-            </li>
-        </ul>
-    </div>
-
-    <!-- REFERENCIAS LOCALES -->
-    <div>
-        <h3 class="text-xl font-semibold text-accent mb-4">Locales</h3>
-        <ul class="space-y-3 text-gray-700">
-            <li class="flex items-start">
-                <span class="text-primary mr-2">•</span>
-                <span>Plan de Desarrollo San Jacinto 2025–2027.</span>
-            </li>
-            <li class="flex items-start">
-                <span class="text-primary mr-2">•</span>
-                <span>Radio Nacional. (2021). <em>San Jacinto, pueblo de la gaita y las artesanías</em>.</span>
-            </li>
-            <li class="flex items-start">
-                <span class="text-primary mr-2">•</span>
-                <span>Encuesta Comunitaria. (2025). Datos no publicados.</span>
-            </li>
-            <li class="flex items-start">
-                <span class="text-primary mr-2">•</span>
-                <span>Acuña Olivera, J. E. (2025). <em>Relato sobre prácticas sostenibles y saberes tradicionales</em> [Video]. YouTube. https://www.youtube.com/watch?v=CH8tE1fpZNg</span>
-            </li>
-            <li class="flex items-start">
-                <span class="text-primary mr-2">•</span>
-                <span>Testimonios orales de habitantes de San Jacinto. (2025). Recopilados en el marco del curso de Educación Sostenible y Ecosofía. No publicados.</span>
-            </li>
-        </ul>
-    </div>
-</div>
-
-                    <div class="mt-8">
-                        <h3 class="text-xl font-semibold text-accent mb-4">Recursos Complementarios</h3>
-                        <div class="grid md:grid-cols-3 gap-4">
-                            <a href="#" class="flex items-center text-accent hover:text-primary">
-                                <i class="fas fa-file-pdf mr-2"></i>
-                                <span>Cartilla Pedagógica (en construcción)</span>
-                            </a>
-                          <a href="https://www.youtube.com/watch?v=SfJT3IWH2Fc&ab_channel=SsistemaMunicipaldeCulturaSanJacintoBol%C3%ADvar" 
-   target="_blank" 
-   class="flex items-center text-blue-700 hover:text-blue-900 mb-1">
-    <i class="fas fa-university mr-2"></i>
-    Fundación Taller Escuela Museo Vivo Olivia Carmona
-</a>
-
-                            <a href="#" class="flex items-center text-accent hover:text-primary">
-                                <i class="fas fa-database mr-2"></i>
-                                <span>Archivo de saberes (en construcción)</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Team Section -->
-          <section class="mb-20">
-    <div class="flex items-center mb-8">
-        <div class="h-1 bg-secondary flex-grow"></div>
-        <h2 class="text-3xl font-bold text-center px-4 text-primary">Equipo Responsable</h2>
-        <div class="h-1 bg-secondary flex-grow"></div>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-8">
-        <!-- Estiben Capdevilla -->
-        <div class="bg-white p-6 rounded-lg shadow-md text-center">
-            <div class="bg-gray-200 rounded-full w-24 h-24 mx-auto mb-4 overflow-hidden">
-                <img src="https://drive.google.com/thumbnail?id=1Bq6klfJbPM_2cy3zTP7p3JmLoImeztlh" 
-                     alt="Foto de Estiben Capdevilla"
-                     class="w-full h-full object-cover">
-            </div>
-            <h3 class="text-xl font-semibold mb-1">Estiben Capdevilla</h3>
-            <p class="text-gray-600 mb-3">Grupo 34</p>
-            <div class="flex justify-center space-x-3">
-                <a href="#" class="text-primary hover:text-secondary">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="#" class="text-primary hover:text-secondary">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
+          <div class="card map-card">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.715427164713!2d-75.1251239!3d9.8297142!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e58cf31a3adda61%3A0x39c551c84f0cfd4c!2sSan%20Jacinto%2C%20Bol%C3%ADvar!5e0!3m2!1ses!2sco!4v1717123456789!5m2!1ses!2sco"
+              title="Mapa de San Jacinto, Bolívar"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+            <p class="map-caption">San Jacinto, Bolívar · Territorio donde se desarrolló la práctica educativa.</p>
+          </div>
         </div>
 
-        <!-- Jessica Gómez -->
-        <div class="bg-white p-6 rounded-lg shadow-md text-center">
-            <div class="bg-gray-200 rounded-full w-24 h-24 mx-auto mb-4 overflow-hidden">
-                <img src="https://drive.google.com/thumbnail?id=1f-t7XmVAggoUS_5_QqLWOBnihrOtVhJc" 
-                     alt="Foto de Jessica Gómez"
-                     class="w-full h-full object-cover">
-            </div>
-            <h3 class="text-xl font-semibold mb-1">Jessica Gómez</h3>
-            <p class="text-gray-600 mb-3">Grupo 33</p>
-            <div class="flex justify-center space-x-3">
-                <a href="#" class="text-primary hover:text-secondary">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="#" class="text-primary hover:text-secondary">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
+        <div class="mt-32">
+          <h3>Fundamentos teóricos</h3>
+          <div class="grid-3">
+            <article class="card pillar">
+              <svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>
+              <h4>Ecosofía</h4>
+              <p class="muted text-sm">Guattari (2000): integración de lo ambiental, lo social y lo subjetivo.</p>
+            </article>
+            <article class="card pillar gold">
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+              <h4>Pedagogía del Territorio</h4>
+              <p class="muted text-sm">Mejía (2020): educación arraigada en contextos locales.</p>
+            </article>
+            <article class="card pillar terracotta">
+              <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+              <h4>Interculturalidad</h4>
+              <p class="muted text-sm">Pérez (2016): diálogo de saberes académicos y ancestrales.</p>
+            </article>
+          </div>
         </div>
 
-        <!-- María Morón -->
-        <div class="bg-white p-6 rounded-lg shadow-md text-center">
-            <div class="bg-gray-200 rounded-full w-24 h-24 mx-auto mb-4 overflow-hidden">
-                <img src="https://drive.google.com/thumbnail?id=1lJHJKb6nlkTqfm0gxnjWYeeqiGbgI11M" 
-                     alt="Foto de María Morón"
-                     class="w-full h-full object-cover">
-            </div>
-            <h3 class="text-xl font-semibold mb-1">María Morón</h3>
-            <p class="text-gray-600 mb-3">Grupo 34</p>
-            <div class="flex justify-center space-x-3">
-                <a href="#" class="text-primary hover:text-secondary">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="#" class="text-primary hover:text-secondary">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
+        <div class="mt-32">
+          <h3>Objetivos de la práctica</h3>
+          <ol class="objectives">
+            <li><span class="obj-num" aria-hidden="true">1</span><span>Recuperar técnicas agrícolas Zenú mediante diálogo intergeneracional.</span></li>
+            <li><span class="obj-num" aria-hidden="true">2</span><span>Crear un archivo vivo audiovisual de saberes tradicionales.</span></li>
+            <li><span class="obj-num" aria-hidden="true">3</span><span>Fortalecer la identidad cultural mediante prácticas artísticas colectivas.</span></li>
+          </ol>
         </div>
+      </div>
+    </section>
+
+    <!-- 2. PRÁCTICA -->
+    <section class="section" id="practica" aria-labelledby="t-practica">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">2</span>
+          <div>
+            <span class="eyebrow">Práctica aplicada</span>
+            <h2 id="t-practica">Práctica educativa aplicada</h2>
+            <p>Semillas de Vida: un programa intercultural de reconexión cultural y ambiental con estudiantes, sabedores locales y familias.</p>
+          </div>
+        </div>
+
+        <div class="program-card">
+          <div class="program-panel">
+            <span class="tag" style="background:rgba(255,255,255,.14);color:#fff;">Programa intercultural</span>
+            <h3>Semillas de Vida</h3>
+            <p>Programa intercultural de reconexión cultural y ambiental.</p>
+            <ul class="meta-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span>Estudiantes 6°–11°, sabedores locales y familias</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>6 semanas · 2 sesiones semanales</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>San Jacinto, Bolívar</span></li>
+            </ul>
+          </div>
+          <div class="program-body">
+            <h3>Metodología ecosófica</h3>
+            <div class="method-grid">
+              <div>
+                <h5>Eje cultural</h5>
+                <ul>
+                  <li>Círculos de palabra ancestral.</li>
+                  <li>Transmisión oral de saberes.</li>
+                  <li>Tejido de hamacas como práctica pedagógica.</li>
+                </ul>
+              </div>
+              <div>
+                <h5>Eje natural</h5>
+                <ul>
+                  <li>Huertas comunitarias escolares.</li>
+                  <li>Medicina natural con plantas locales.</li>
+                  <li>Arte con elementos naturales.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="mt-32">Fases de implementación</h3>
+        <div class="grid-3">
+          <article class="card phase-card pillar">
+            <span class="phase-num" aria-hidden="true">01</span>
+            <h3>Sentir el Territorio</h3>
+            <p>Se realizan recorridos guiados en entornos naturales locales y mapeo del territorio donde los estudiantes desarrollan la percepción del entorno a través de sus sentidos; registran en un diario reflexivo las problemáticas que evidencien y las emociones que les produzca estar en contacto con el territorio.</p>
+          </article>
+          <article class="card phase-card pillar gold">
+            <span class="phase-num" aria-hidden="true">02</span>
+            <h3>Escuchar para Recordar</h3>
+            <p>Se fomentan diálogos intergeneracionales con sabedores (tejedoras, agricultores, curanderos, músicos) para compartir sus conocimientos con los estudiantes, reconociendo el valor de la oralidad como medio fundamental de transmisión mediante la voz a voz y la escucha atenta.</p>
+          </article>
+          <article class="card phase-card pillar terracotta">
+            <span class="phase-num" aria-hidden="true">03</span>
+            <h3>Expresar lo Aprendido</h3>
+            <p>Creación artística colectiva (mural comunitario, canción, podcast, obra de teatro) donde se plasmen los aprendizajes de las fases y se reflexione sobre los cambios que podemos iniciar para preservar nuestra identidad cultural y mejorar la relación con el entorno.</p>
+          </article>
+        </div>
+
+        <div class="mt-32">
+          <h3>Actividades de deconstrucción</h3>
+          <div class="card table-card">
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Tabla de actividades de deconstrucción">
+              <table class="data">
+                <caption class="sr-only">Actividades de deconstrucción: práctica tradicional, innovación pedagógica y vinculación Zenú</caption>
+                <thead>
+                  <tr><th scope="col">Categoría</th><th scope="col">Práctica tradicional</th><th scope="col">Innovación pedagógica</th><th scope="col">Vinculación Zenú</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Cultural</th><td>Transmisión escrita</td><td>Círculos de palabra ancestral</td><td>Oralidad como memoria viva</td></tr>
+                  <tr><th scope="row">Natural</th><td>Arte occidental</td><td>Naturaleza como lienzo</td><td>Conexión espiritual con la tierra</td></tr>
+                  <tr><th scope="row">Económico</th><td>Emprendimiento neoliberal</td><td>Tejido de hamacas</td><td>Economía solidaria</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EVIDENCIAS -->
+    <section class="section" id="evidencias" aria-labelledby="t-evidencias">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">3</span>
+          <div>
+            <span class="eyebrow">Evidencias</span>
+            <h2 id="t-evidencias">Evidencias de la aplicación</h2>
+            <p>Registros visuales y sonoros del proceso: tejido, palabra, territorio y voces de quienes participaron.</p>
+          </div>
+        </div>
+
+        <h3>Galería multimedia</h3>
+        <div class="gallery">
+          <article class="card gallery-card">
+            <div class="media-frame tall">
+              <img src="assets/taller-tejido.webp" width="738" height="1600" loading="lazy" alt="Sabedora enseñando el tejido Zenú a estudiantes en un taller">
+            </div>
+            <div class="gallery-copy">
+              <h3>Taller de Tejido Zenú</h3>
+              <p>Sabedora enseñando técnicas tradicionales a estudiantes.</p>
+            </div>
+          </article>
+
+          <article class="card gallery-card">
+            <div class="media-frame">
+              <iframe src="https://www.youtube.com/embed/CH8tE1fpZNg" title="Círculo de la Palabra: relato de José Eustacio Acuña Olivera" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="gallery-copy">
+              <h3>Círculo de la Palabra</h3>
+              <p>Relato de José Eustacio Acuña Olivera sobre cómo las familias practicaban de manera sostenible la agricultura, la panadería, la artesanía y la caza en San Jacinto, Bolívar.</p>
+            </div>
+          </article>
+
+          <article class="card gallery-card">
+            <div class="media-frame podcast-art" aria-hidden="true">
+              <div class="podcast-mic"><svg class="icon" style="width:26px;height:26px"><use href="#i-mic"/></svg></div>
+              <div class="wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <span class="tag">En construcción</span>
+            </div>
+            <div class="gallery-copy">
+              <h3>Podcast Comunitario</h3>
+              <p>Testimonios sobre medicina tradicional. <span class="tag terracotta">En construcción</span></p>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-32">
+          <h3>Testimonios clave</h3>
+          <div class="grid-2">
+            <article class="card testimonial">
+              <blockquote>“Nunca había hablado tanto con mi abuela hasta estos talleres. Ahora sé que las plantas de nuestro patio son medicina”.</blockquote>
+              <footer>
+                <span class="avatar-initial" aria-hidden="true">S</span>
+                <span><strong>Sofía, 15 años</strong><span>Estudiante participante</span></span>
+              </footer>
+            </article>
+            <article class="card testimonial">
+              <blockquote>“Por fin los jóvenes preguntan cómo sembramos antes, sin químicos. Eso vale más que cualquier pago”.</blockquote>
+              <footer>
+                <span class="avatar-initial terra" aria-hidden="true">JL</span>
+                <span><strong>Don José Lora Reyes (el pollo), 64 años</strong><span>Sabedor local</span></span>
+              </footer>
+            </article>
+          </div>
+        </div>
+
+        <div class="card mt-32">
+          <div class="pillar" style="border:0;padding:0;">
+            <span class="icon-wrap" style="width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:rgba(31,77,58,.09);color:var(--green);margin-bottom:12px;"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></span>
+            <h3>Consentimientos informados</h3>
+            <p class="muted">Proceso ético documentado. Todos los participantes firmaron consentimientos adaptados culturalmente, incluyendo:</p>
+            <ul class="check-list mt-24">
+              <li><span class="check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span>Versión en lenguaje sencillo para población rural.</span></li>
+              <li><span class="check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span>Opción de firma simbólica para no alfabetizados.</span></li>
+              <li><span class="check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span>Explicación audiovisual de derechos de participación.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DIVULGACIÓN -->
+    <section class="section" id="divulgacion" aria-labelledby="t-divulgacion">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">4</span>
+          <div>
+            <span class="eyebrow">Divulgación</span>
+            <h2 id="t-divulgacion">Formato de divulgación</h2>
+            <p>Una plataforma digital integral y una estrategia de apropiación comunitaria para que la experiencia trascienda el aula.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="highlight-card">
+            <span class="tag" style="background:rgba(255,255,255,.14);color:#fff;">Plataforma digital</span>
+            <h3>Plataforma Digital Integral</h3>
+            <p>Sitio web responsive diseñado en Google Sites para garantizar acceso incluso con conexiones limitadas.</p>
+            <ul class="feature-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><div><strong>Video documental “Semillas que Germinan”</strong><span>15 minutos.</span></div></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg><div><strong>Podcast serie “Voces del San Jacinto que Resiste”</strong><span>Testimonios y memorias del territorio.</span></div></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><div><strong>Guías descargables</strong><span>Para replicar la experiencia.</span></div></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-qr"/></svg><div><strong>Acceso mediante QR</strong><span>En espacios comunitarios.</span></div></li>
+            </ul>
+            <p style="margin-top:22px;"><span class="tag" style="background:rgba(255,255,255,.14);color:#fff;">Sitio de divulgación · Próximamente</span></p>
+          </div>
+
+          <div class="preview-mock" aria-label="Vista previa ilustrativa del sitio de divulgación">
+            <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="mock-body" aria-hidden="true">
+              <div class="mock-hero"></div>
+              <div class="mock-line"></div>
+              <div class="mock-line short"></div>
+              <div class="mock-cards"><span></span><span></span><span></span></div>
+            </div>
+            <div class="preview-caption">
+              <strong>Preview del Sitio Web</strong>
+              <span>Diseño accesible y amigable para toda la comunidad.</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="mt-32">Estrategia de apropiación comunitaria</h3>
+        <div class="grid-4">
+          <article class="card icon-card">
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true"><use href="#i-radio"/></svg></span>
+            <h3>Radios Comunitarias</h3>
+            <p>Cápsulas informativas en emisoras locales.</p>
+          </article>
+          <article class="card icon-card">
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true"><use href="#i-grad"/></svg></span>
+            <h3>Talleres Multiplicadores</h3>
+            <p>Formación de replicadores en veredas.</p>
+          </article>
+          <article class="card icon-card">
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true"><use href="#i-calendar2"/></svg></span>
+            <h3>Feria Anual</h3>
+            <p>Exposición de resultados a la comunidad.</p>
+          </article>
+          <article class="card icon-card">
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+            <h3>Cartilla Pedagógica</h3>
+            <p>Guía impresa para contextos sin internet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EVALUACIÓN -->
+    <section class="section" id="evaluacion" aria-labelledby="t-evaluacion">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">5</span>
+          <div>
+            <span class="eyebrow">Evaluación</span>
+            <h2 id="t-evaluacion">Evaluación y sostenibilidad</h2>
+            <p>Cómo medimos los aprendizajes y cómo se sostiene la experiencia en el tiempo.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card list-block">
+            <h3>Sistema de evaluación participativa</h3>
+            <h4>Indicadores cualitativos</h4>
+            <ul>
+              <li>Cambio en narrativas juveniles sobre el territorio (análisis de dibujos pre/post).</li>
+              <li>Número de prácticas ancestrales recuperadas.</li>
+              <li>Percepción de conexión cultural (escala Likert).</li>
+            </ul>
+            <h4 style="margin-top:18px;">Indicadores cuantitativos</h4>
+            <ul>
+              <li>85% de asistencia promedio a talleres.</li>
+              <li>12 sabedores locales involucrados.</li>
+              <li>3 huertas escolares establecidas.</li>
+            </ul>
+          </div>
+
+          <div class="card table-card">
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Tabla de cronograma">
+              <table class="data">
+                <caption>Cronograma</caption>
+                <thead>
+                  <tr><th scope="col">Fase</th><th scope="col">Mayo 2025</th><th scope="col">Jun–Jul</th><th scope="col">Agosto 2025</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Diagnóstico</th><td><span class="check" aria-label="Cumplido"><svg class="icon"><use href="#i-check"/></svg></span></td><td></td><td></td></tr>
+                  <tr><th scope="row">Talleres</th><td></td><td><span class="check" aria-label="Cumplido"><svg class="icon"><use href="#i-check"/></svg></span></td><td></td></tr>
+                  <tr><th scope="row">Sistematización</th><td></td><td></td><td><span class="check" aria-label="Cumplido"><svg class="icon"><use href="#i-check"/></svg></span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-note">* Sujeto a cambios por cualquier imprevisto.</p>
+          </div>
+        </div>
+
+        <h3 class="mt-32">Plan de sostenibilidad</h3>
+        <div class="grid-3 sustain">
+          <article class="card">
+            <svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg>
+            <h3>Alianzas Estratégicas</h3>
+            <ul><li>Acuerdo con la Junta de Acción Comunal.</li><li>Vinculación al PEI de 3 escuelas.</li></ul>
+          </article>
+          <article class="card">
+            <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+            <h3>Formación de Multiplicadores</h3>
+            <ul><li>8 jóvenes líderes capacitados.</li><li>Guías metodológicas locales.</li></ul>
+          </article>
+          <article class="card">
+            <svg class="icon" aria-hidden="true"><use href="#i-seed"/></svg>
+            <h3>Proyección a Largo Plazo</h3>
+            <ul><li>Banco de semillas comunitario.</li><li>Ruta ecoturística pedagógica.</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. REFLEXIÓN -->
+    <section class="section" id="reflexion" aria-labelledby="t-reflexion">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">6</span>
+          <div>
+            <span class="eyebrow">Reflexión</span>
+            <h2 id="t-reflexion">Reflexión final</h2>
+            <p>Lo que San Jacinto nos enseñó sobre escuchar, sembrar y aprender con el territorio.</p>
+          </div>
+        </div>
+
+        <div class="reflection">
+          <div class="reflection-side">
+            <span class="eyebrow" style="background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.22);color:#fff;">Aprendizajes</span>
+            <h3>Aprendizajes Clave</h3>
+            <p>Lo que San Jacinto nos enseñó.</p>
+          </div>
+          <div class="reflection-main">
+            <p>Esta práctica nos reveló que la verdadera innovación pedagógica no está en la tecnología, sino en la capacidad de <strong>escuchar el latido del territorio</strong>. San Jacinto, con su resistencia cultural silenciosa, nos mostró caminos que los libros no enseñan:</p>
+            <ul>
+              <li>La educación sostenible debe ser como la ceiba: <em>arraigada en lo local, flexible ante los cambios y con ramas que acojan a todos</em>.</li>
+              <li>Los saberes ancestrales no son “tradición”, sino <strong>tecnología social probada</strong> durante siglos.</li>
+              <li>La evaluación auténtica ocurre cuando los abuelos reconocen en sus nietos el respeto por la tierra.</li>
+            </ul>
+            <blockquote>“Aprendimos a descubrir el valor de caminar lento, mirar con el corazón y enseñar desde el sentir. Nos reconectamos con la naturaleza como maestra, con la comunidad como raíz y con la educación como un acto vivo de transformación”.</blockquote>
+            <div class="thanks">
+              <h3>Agradecimientos éticos</h3>
+              <p>Queremos expresar nuestra gratitud profunda a los sabedores y sabedoras de San Jacinto, Bolívar, que compartieron su palabra, su historia y su sentir con nosotros. Su generosidad es la raíz de este proceso educativo.</p>
+              <p>En especial agradecemos al señor <strong>José Eustacio Acuña Olivera</strong> por su valioso relato audiovisual, y a las familias que participaron en los círculos de palabra, caminatas y talleres comunitarios.</p>
+              <p>Todo el proceso se realizó con consentimiento informado adaptado culturalmente, garantizando el respeto por los derechos y la dignidad de cada participante.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="mt-32">Recomendaciones</h3>
+        <div class="grid-2">
+          <article class="card rec-card">
+            <h3>Para la Comunidad Educativa</h3>
+            <ul>
+              <li>Institucionalizar los círculos de palabra como práctica pedagógica mensual.</li>
+              <li>Crear un consejo intergeneracional de saberes locales.</li>
+              <li>Documentar procesos en formatos accesibles (audiovisual, pictográfico).</li>
+            </ul>
+          </article>
+          <article class="card rec-card terra">
+            <h3>Para Políticas Públicas</h3>
+            <ul>
+              <li>Reconocer horas curriculares para sabedores tradicionales.</li>
+              <li>Incluir indicadores culturales en evaluaciones institucionales.</li>
+              <li>Fondos concursables para prácticas pedagógicas ecosóficas.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. REFERENCIAS -->
+    <section class="section" id="referencias" aria-labelledby="t-referencias">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">7</span>
+          <div>
+            <span class="eyebrow">Referencias</span>
+            <h2 id="t-referencias">Referencias y recursos</h2>
+            <p>Fuentes teóricas, locales y recursos complementarios que sustentan el portafolio.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <p class="card-kicker">Bibliográficas</p>
+            <h3>Bibliográficas</h3>
+            <ul class="refs-list">
+              <li>Guattari, F. (2000). <em>Las tres ecologías</em>. Pre-Textos.</li>
+              <li>Mejía, M. (2020). <em>Educación(es) en la(s) globalización(es)</em>. Desde Abajo.</li>
+              <li>Pérez, M. (2016). <em>La Educación Intercultural</em>. Recuperado de https://www.redalyc.org</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="card-kicker">Locales</p>
+            <h3>Locales</h3>
+            <ul class="refs-list">
+              <li>Plan de Desarrollo San Jacinto 2025–2027.</li>
+              <li>Radio Nacional. (2021). <em>San Jacinto, pueblo de la gaita y las artesanías</em>.</li>
+              <li>Encuesta Comunitaria. (2025). Datos no publicados.</li>
+              <li>Acuña Olivera, J. E. (2025). <em>Relato sobre prácticas sostenibles y saberes tradicionales</em> [Video]. YouTube. https://www.youtube.com/watch?v=CH8tE1fpZNg</li>
+              <li>Testimonios orales de habitantes de San Jacinto. (2025). Recopilados en el marco del curso de Educación Sostenible y Ecosofía. No publicados.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="card mt-24">
+          <h3>Recursos complementarios</h3>
+          <ul class="resource-list">
+            <li><svg class="icon" aria-hidden="true" style="color:var(--green-2)"><use href="#i-file"/></svg><span>Cartilla Pedagógica</span> <span class="tag">En construcción</span></li>
+            <li><svg class="icon" aria-hidden="true" style="color:var(--green-2)"><use href="#i-film"/></svg><a class="resource-link" href="https://www.youtube.com/watch?v=SfJT3IWH2Fc&ab_channel=SsistemaMunicipaldeCulturaSanJacintoBol%C3%ADvar" target="_blank" rel="noopener noreferrer">Fundación Taller Escuela Museo Vivo Olivia Carmona <svg class="icon" style="width:15px;height:15px" aria-hidden="true"><use href="#i-external"/></svg></a></li>
+            <li><svg class="icon" aria-hidden="true" style="color:var(--green-2)"><use href="#i-book"/></svg><span>Archivo de saberes</span> <span class="tag">En construcción</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section class="section" id="equipo" aria-labelledby="t-equipo">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">+</span>
+          <div>
+            <span class="eyebrow">Equipo</span>
+            <h2 id="t-equipo">Equipo responsable</h2>
+            <p>Estudiantes de la Maestría en Educación para la Innovación Pedagógica que hicieron posible esta práctica.</p>
+          </div>
+        </div>
+
+        <div class="grid-3 team-grid">
+          <article class="card team-card">
+            <div class="team-photo"><img src="assets/equipo-estiben.webp" width="1199" height="1599" loading="lazy" alt="Fotografía de Estiben Capdevilla"></div>
+            <h3>Estiben Capdevilla</h3>
+            <p class="team-role">Grupo 34</p>
+            <p>Ingeniero de Sistemas y docente. Creador de este portafolio y de la experiencia Semillas de Vida.</p>
+            <a class="btn btn-ghost" href="https://ecapdevilla.github.io/portafolio-ecapdevilla/" target="_blank" rel="noopener noreferrer">Portafolio profesional <svg class="icon" style="width:15px;height:15px" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="card team-card">
+            <div class="team-photo"><img src="assets/equipo-jessica.webp" width="1080" height="1328" loading="lazy" alt="Fotografía de Jessica Gómez"></div>
+            <h3>Jessica Gómez</h3>
+            <p class="team-role">Grupo 33</p>
+            <p>Integrante del equipo de la práctica educativa Semillas de Vida.</p>
+          </article>
+          <article class="card team-card">
+            <div class="team-photo"><img src="assets/equipo-maria.webp" width="1600" height="1600" loading="lazy" alt="Fotografía de María Morón"></div>
+            <h3>María Morón</h3>
+            <p class="team-role">Grupo 34</p>
+            <p>Integrante del equipo de la práctica educativa Semillas de Vida.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-leaf"/></svg></span>
+            <strong>Semillas de Vida</strong>
+          </div>
+          <p>Programa educativo intercultural para la reconexión cultural y ambiental en San Jacinto, Bolívar. “Recuperando saberes ancestrales para sembrar futuro”.</p>
+        </div>
+        <div>
+          <h3>Enlaces rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="#contexto">Contexto</a></li>
+            <li><a href="#practica">Práctica educativa</a></li>
+            <li><a href="#evidencias">Evidencias</a></li>
+            <li><a href="#divulgacion">Divulgación</a></li>
+            <li><a href="#evaluacion">Evaluación</a></li>
+            <li><a href="#reflexion">Reflexión</a></li>
+            <li><a href="#referencias">Referencias</a></li>
+            <li><a href="#equipo">Equipo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <ul class="footer-contact">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>San Jacinto, Bolívar, Colombia.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span><a href="mailto:semillasdevida@edu.co">semillasdevida@edu.co</a></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-grad"/></svg><span>Maestría en Educación para la Innovación Pedagógica · Seminario III.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Semillas de Vida. Todos los derechos reservados.</span>
+        <span>Práctica educativa · Eje 4 — Educación Sostenible y Ecosofía</span>
+      </div>
     </div>
+  </footer>
 
-</section>
-        </main>
+  <button class="to-top" id="toTop" type="button" aria-label="Volver arriba">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+  </button>
 
-        <!-- Footer -->
-        <footer class="bg-primary text-white py-12">
-            <div class="container mx-auto px-4">
-                <div class="grid md:grid-cols-4 gap-8">
-                    <div>
-                        <h3 class="text-xl font-bold mb-4">Semillas de Vida</h3>
-                        <p class="text-primary-200">Programa educativo intercultural para la reconexión cultural y ambiental en San Jacinto Bolívar</p>
-                    </div>
-                    <div>
-                        <h4 class="font-semibold mb-4">Enlaces Rápidos</h4>
-                        <ul class="space-y-2">
-                            <li><a href="#contexto" class="hover:text-secondary">Contexto</a></li>
-                            <li><a href="#practica" class="hover:text-secondary">Práctica Educativa</a></li>
-                            <li><a href="#evidencias" class="hover:text-secondary">Evidencias</a></li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 class="font-semibold mb-4">Contacto</h4>
-                        <ul class="space-y-2">
-                            <li class="flex items-start">
-                                <i class="fas fa-map-marker-alt mt-1 mr-2"></i>
-                                <span>San Jacinto Bolívar, Colombia</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-envelope mt-1 mr-2"></i>
-                                <span>semillasdevida@edu.co</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 class="font-semibold mb-4">Síguenos</h4>
-                        <div class="flex space-x-4">
-                            <a href="#" class="text-2xl hover:text-secondary">
-                                <i class="fab fa-facebook"></i>
-                            </a>
-                            <a href="#" class="text-2xl hover:text-secondary">
-                                <i class="fab fa-instagram"></i>
-                            </a>
-                            <a href="#" class="text-2xl hover:text-secondary">
-                                <i class="fab fa-youtube"></i>
-                            </a>
-                        </div>
-                        <div class="mt-6">
-                            <img src="https://via.placeholder.com/120x60" alt="QR Code" class="h-20 mx-auto">
-                            <p class="text-xs text-center mt-2 text-primary-200">Escanea para visitar nuestro sitio</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="border-t border-primary-300 mt-8 pt-8 text-center text-primary-200 text-sm">
-                    <p>© 2025 Semillas de Vida. Todos los derechos reservados.</p>
-                    <p class="mt-2">Maestría en Educación para la Innovación Pedagógica - Seminario III</p>
-                </div>
-            </div>
-        </footer>
-
-        <!-- Back to Top Button -->
-        <button id="backToTop" class="fixed bottom-6 right-6 bg-secondary text-white rounded-full w-12 h-12 flex items-center justify-center shadow-lg hidden">
-            <i class="fas fa-arrow-up"></i>
-        </button>
-
-        <script>
-            // Back to top button
-            const backToTopButton = document.getElementById('backToTop');
-            
-            window.addEventListener('scroll', () => {
-                if (window.pageYOffset > 300) {
-                    backToTopButton.classList.remove('hidden');
-                } else {
-                    backToTopButton.classList.add('hidden');
-                }
-            });
-            
-            backToTopButton.addEventListener('click', () => {
-                window.scrollTo({
-                    top: 0,
-                    behavior: 'smooth'
-                });
-            });
-
-            // Smooth scrolling for navigation links
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    
-                    document.querySelector(this.getAttribute('href')).scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                });
-            });
-        </script>
-    </body>
+  <script>
+    (function () {
+      var btn = document.getElementById('toTop');
+      if (!btn) return;
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function update() {
+        if (window.scrollY > 480) btn.classList.add('visible');
+        else btn.classList.remove('visible');
+      }
+      window.addEventListener('scroll', update, { passive: true });
+      update();
+      btn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+      });
+    })();
+  </script>
+</body>
 </html>
